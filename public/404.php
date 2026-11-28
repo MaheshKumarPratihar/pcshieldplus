@@ -1,0 +1,1 @@
+<?php require __DIR__.'/../app/bootstrap.php';http_response_code(404);start_page('Page not found'); ?><section class="shell section empty"><p class="eyebrow">A SMALL DETOUR</p><h1>This page isn’t here.</h1><p>Let’s get you back to a clearer starting point.</p><a class="button" href="/">Back to home <?=icon('arrow')?></a></section><?php end_page(); ?>

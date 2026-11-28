@@ -1,0 +1,7 @@
+DirectoryIndex index.php
+Options -Indexes -MultiViews
+ErrorDocument 404 /404.php
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^\. - [F,L]
+</IfModule>
