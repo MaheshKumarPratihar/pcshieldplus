@@ -4,7 +4,7 @@ Created 28 November 2026. The user requested a new PHP antivirus website inspire
 
 ## Current state
 
-The site is local at http://127.0.0.1:3107/, served by Docker container `clearharbor-php-preview`, using PHP 8.5. The bind mount is read-only inside Docker, so edit this workspace to update the preview. No repository, domain or hosting deployment has been created for this project.
+The site is local at http://127.0.0.1:3107/, served by Docker container `clearharbor-php-preview`, using PHP 8.5. The bind mount is read-only inside Docker, so edit this workspace to update the preview. The user supplied https://github.com/MaheshKumarPratihar/clearharbor and authorized uploading this project. The PHP project is pushed to its `main` branch; `origin` tracks that repository. No domain or hosting deployment has been created for this project.
 
 ## Design
 
