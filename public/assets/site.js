@@ -61,7 +61,7 @@
   const download = (name, text) => { const url = URL.createObjectURL(new Blob([text], { type: 'text/plain;charset=utf-8' })); const link = document.createElement('a'); link.href = url; link.download = name; link.click(); setTimeout(() => URL.revokeObjectURL(url), 1000); };
   document.querySelector('[data-export-list]')?.addEventListener('click', () => {
     if (!saved.length) return;
-    download('clearharbor-shortlist.txt', 'CLEARHARBOR SECURITY — YOUR SHORTLIST\n\n' + saved.map(id => { const p = products[id]; return `${p.brand} ${p.name}\nPlatforms: ${p.platforms.join(', ')}\nManufacturer: ${p.source}\n`; }).join('\n') + '\nConfirm device limits, activation region, term and renewal conditions before purchase. This list is not an order.');
+    download('pcshieldplus-shortlist.txt', 'PCSHIELDPLUS — YOUR SHORTLIST\n\n' + saved.map(id => { const p = products[id]; return `${p.brand} ${p.name}\nPlatforms: ${p.platforms.join(', ')}\nManufacturer: ${p.source}\n`; }).join('\n') + '\nConfirm device limits, activation region, term and renewal conditions before purchase. This list is not an order.');
     toast('Your shortlist download is ready.');
   });
   document.querySelector('[data-enquiry]')?.addEventListener('submit', event => {
@@ -70,7 +70,7 @@
     if (!form.reportValidity()) return;
     const data = new FormData(form), message = String(data.get('message')).trim();
     if (message.length < 10) { form.querySelector('textarea').setCustomValidity('Add a little more detail, at least 10 characters.'); form.reportValidity(); return; }
-    download('clearharbor-note.txt', `CLEARHARBOR SECURITY — YOUR NOTE\n\nTopic: ${data.get('topic')}\nProduct/page: ${data.get('product') || 'Not specified'}\n\n${message}\n\nPrepared locally. This note has not been sent.`);
+    download('pcshieldplus-note.txt', `PCSHIELDPLUS — YOUR NOTE\n\nTopic: ${data.get('topic')}\nProduct/page: ${data.get('product') || 'Not specified'}\n\n${message}\n\nPrepared locally. This note has not been sent.`);
     document.querySelector('[data-form-status]').textContent = 'Your note is ready to download. Nothing has been sent.';
   });
   document.querySelector('[data-enquiry] textarea')?.addEventListener('input', event => event.target.setCustomValidity(''));

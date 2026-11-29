@@ -1,6 +1,6 @@
 # Project instructions
 
-Build and modify ClearHarbor Security here. Do not change the sibling printer projects.
+Build and modify pcshieldplus here. Do not change the sibling printer projects.
 
 Read `ANTIGRAVITY_CONTEXT.md` before substantial edits. Keep native PHP, CSS and JavaScript unless a requirement needs more. Use `public/` as the document root and keep `app/` private. Escape dynamic HTML with `e()` and accept query parameters only through the scalar `query()` helper.
 

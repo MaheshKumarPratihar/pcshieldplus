@@ -1,10 +1,10 @@
-# ClearHarbor Security
+# pcshieldplus
 
 Original PHP security-software catalogue, built as a starting point for later changes. Uses native PHP, CSS and JavaScript with no package installation or database.
 
 ## Preview
 
-Open http://127.0.0.1:3107/ while the `clearharbor-php-preview` Docker container is running.
+Open http://127.0.0.1:3107/ while the `pcshieldplus-php-preview` Docker container is running.
 
 With PHP installed, run from this directory:
 
@@ -15,7 +15,7 @@ php -S 127.0.0.1:3107 -t public router.php
 With Docker:
 
 ```sh
-docker run --rm --name clearharbor-php-preview -p 127.0.0.1:3107:8080 -v "$PWD:/site:ro" -w /site php:8.5-cli-alpine php -S 0.0.0.0:8080 -t public router.php
+docker run --rm --name pcshieldplus-php-preview -p 127.0.0.1:3107:8080 -v "$PWD:/site:ro" -w /site php:8.5-cli-alpine php -S 0.0.0.0:8080 -t public router.php
 ```
 
 ## Included

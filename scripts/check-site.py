@@ -31,7 +31,7 @@ routes += ['/guide/?id=' + value for value in ['before-you-choose', 'activation-
 routes += ['/compare/?ids=bitdefender-total,eset-essential,bitdefender-mac']
 for route in routes:
     body = get(route)
-    assert 'ClearHarbor' in body, route
+    assert 'pcshieldplus' in body, route
     parser = Links(); parser.url = base + route; parser.feed(body)
 for url in references:
     if urlsplit(url).netloc == urlsplit(base).netloc:

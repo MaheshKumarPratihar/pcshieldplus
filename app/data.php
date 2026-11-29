@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-const SITE_NAME = 'ClearHarbor Security';
+const SITE_NAME = 'pcshieldplus';
 const VERIFIED = '28 November 2026';
 function products(): array {
     return [

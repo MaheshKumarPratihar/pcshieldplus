@@ -1,6 +1,6 @@
 ---
-name: clearharbor
-description: Continue editing the ClearHarbor Security PHP website in this project.
+name: pcshieldplus
+description: Continue editing the pcshieldplus PHP website in this project.
 ---
 
 Read `../../ANTIGRAVITY_CONTEXT.md`, `../../AGENTS.md` and `../../README.md`. Preserve the existing PHP structure and original design unless the user requests a redesign. Product records and guides live in `app/data.php`; shared components live in `app/bootstrap.php`.
